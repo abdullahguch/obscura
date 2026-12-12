@@ -4,7 +4,7 @@ A React component library developed in the darkroom.
 
 Obscura is **39 primitives** with fiber-paper surfaces, letterpress shadows, catalog type, and a single amber safelight for signal. The component types will feel familiar (buttons, dialogs, tables). The design will not.
 
-You copy the source into your project. You own every line.
+You copy the source into your project.
 
 ## Stack
 
